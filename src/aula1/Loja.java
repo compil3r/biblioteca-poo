@@ -8,7 +8,7 @@ public class Loja {
 		
 		Map<String, Integer> notas = new HashMap<>();
 		
-		notas.put("Isadora!!!!", 5);
+		notas.put("Isadora", 5);
 		notas.put("Alexsandro", 4);
 		notas.put("Eduardo", 7);
 		notas.put("Isadora", 10);
